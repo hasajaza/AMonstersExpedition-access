@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.1
+
+- **Fixed: exhibits announced on water or bare land where there was nothing.** The three roller
+  coaster exhibits each include a large invisible box that shares the plaque's text, and the mod
+  listed the corner of that box as a second exhibit, sometimes on a neighbouring island. The
+  diamond ring had the same problem. Only plaques you can walk up to and read are listed now.
+- The version written to the BepInEx log is now the real one. It said 0.1.0 in every release.
+
 ## 1.2.0
 
 ### Controller support

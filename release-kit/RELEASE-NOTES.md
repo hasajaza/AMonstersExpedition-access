@@ -4,7 +4,7 @@ running.
 
 ## Install
 
-Download **AMEAccess-1.2.0-complete.zip** below. It contains everything, including BepInEx.
+Download **AMEAccess-1.2.1-complete.zip** below. It contains everything, including BepInEx.
 
 1. Close the game. Extract the whole zip to any folder, for example Downloads.
 2. Open the extracted folder and run **Install.cmd** (select it and press Enter).
@@ -14,8 +14,18 @@ Download **AMEAccess-1.2.0-complete.zip** below. It contains everything, includi
 
 Press **F1** in game to hear the keys, one per press. Press **F2** to change any of them.
 
-If you already have BepInEx 5 win_x86 installed, use **AMEAccess-1.2.0-mod-only.zip** instead
+If you already have BepInEx 5 win_x86 installed, use **AMEAccess-1.2.1-mod-only.zip** instead
 and extract it into the game folder, the one containing the game's .exe.
+
+## New in 1.2.1
+
+**No more exhibits on water or empty land.** The mod sometimes announced an exhibit where there
+was nothing, so jumping to it with End landed on water or bare ground. Four exhibits were
+affected: the three roller coaster ones and the diamond ring. Each has a large invisible piece
+that shares the exhibit's text, and the mod was reporting that piece as well. Now only plaques
+you can walk up to and read are listed.
+
+The BepInEx log now shows the mod's real version.
 
 ## New in 1.2.0
 

@@ -148,7 +148,10 @@ namespace AMEAccess.Game
 
                 if (p.type == PieceType.Landmark)
                 {
-                    string t = GameText.ExhibitTitle(p as Landmark);
+                    var lm = p as Landmark;
+                    // Not the invisible boxes that share an exhibit's text; see Landmarks.KindOf.
+                    string t = Landmarks.KindOf(lm) == LandmarkKind.Exhibit
+                        ? GameText.ExhibitTitle(lm) : null;
                     if (!string.IsNullOrEmpty(t)) return Tidy(t);   // best possible name
                 }
                 else if (p.type == PieceType.Villager && villager == null)

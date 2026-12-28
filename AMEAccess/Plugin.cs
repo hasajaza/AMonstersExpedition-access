@@ -50,7 +50,7 @@ namespace AMEAccess
     {
         public const string Guid = "hassan.ameaccess";
         public const string Name = "A Monster's Expedition Accessibility";
-        public const string Version = "0.1.0";
+        public const string Version = "1.2.1";
 
         internal static Plugin Instance;
 

@@ -34,8 +34,16 @@ namespace AMEAccess.Game
         {
             if (lm == null) return LandmarkKind.Decoration;
 
-            // Plaque text is the definition of an exhibit.
-            if (!string.IsNullOrEmpty(GameText.ExhibitTitle(lm))) return LandmarkKind.Exhibit;
+            // Plaque text you can actually walk up to is the definition of an exhibit.
+            //
+            // Text alone is not enough. The three roller coasters each carry a second piece, an
+            // invisible "Bounds Extender" about 12 tiles wide and 30 high, and the text belongs
+            // to the whole group, so that box claimed to be the exhibit too. Its corner is on
+            // open water or bare land, often on another island. The diamond ring is the same
+            // sort of thing, with its real plaque standing separately. The game only lets you
+            // read PHYSICAL pieces, and every real plaque in the game data is one.
+            if (lm.IsPhysical() && !string.IsNullOrEmpty(GameText.ExhibitTitle(lm)))
+                return LandmarkKind.Exhibit;
 
             if (lm.group != null && lm.group.isFriend) return LandmarkKind.Friend;
 
